@@ -63,7 +63,7 @@ variable "tags" {
 }
 
 variable "image_id" {
-  type = string
+  type        = string
   description = "ID of the image to use for the node"
   nullable    = false
 }

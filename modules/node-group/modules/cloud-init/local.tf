@@ -83,5 +83,6 @@ locals {
     "kubectl",
     "containerd",
     "helm",
+    "qemu-guest-agent"
   ]
 }

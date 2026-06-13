@@ -4,7 +4,7 @@ variable "domain" {
 }
 
 variable "network_id" {
-  type = string
+  type        = string
   description = "ID of the network"
 }
 
